@@ -1,0 +1,4 @@
+# Logo Placeholder
+# Simpan logo PNG Anda di sini dengan nama 'logo.png'
+# Ukuran yang disarankan: 200x200 pixels atau lebih besar
+# Format: PNG dengan background transparan
